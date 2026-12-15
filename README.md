@@ -13,5 +13,3 @@ This tree contains documentation and metadata only. Bring your own supported cop
 No external project was established in the earlier local research. This is not an exclusivity claim.
 
 We welcome cooperation with existing projects. A project row records work; it does not reserve a game or claim exclusive ownership.
-
-We welcome cooperation with existing projects. A project row does not reserve a game or confer exclusive ownership.
