@@ -5,6 +5,8 @@
   "project": "wots3_x360_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 9,087/36,390 rows marked matched; 372,284/12,545,948 recorded bytes (2.97%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
-  "$schema": "https://recomp.fyi/schema/v1.json"
+  "notes": "Snapshot 2026-12-14: 9,087/36,390 rows marked matched; 372,284/12,545,948 recorded bytes (2.97%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "x-publication-approved": true,
+  "x-disposition": "published"
 }
